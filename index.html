@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>  Document</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.7/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-LN+7fdVzj6u52u30Kp6M/trliBMCMKTyK833zpbD+pXdCLuTusPj697FH4R/5mcr" crossorigin="anonymous">
+    <link rel="stylesheet" href="style.css">
+    <script src="script.js"></script>
+</head>
+<body>
+    <header class="bg-body-secondary">
+<h1 >Productivity Hub</h1>
+    <p class="text-secondary"> Manage your tasks and recipes in one place</p>
+    </header>
+    <main class="bg-body-secondary" style="height: 700px;">
+      <div class="container  bg-white rounded-3 position-relative">
+  <div class="card-header text-center fs-3 text pt-4"> Task Management</div>
+  <hr>
+  <div class="card-body">
+    <div class="row d-flex justify-content-xxl-between d-flex justify-content-md-around m-3">
+         <button class="col-6 btn1 text-white " style="width:600px;" onclick="view()">View All Tasks</button> 
+  <button class="col-6 btn2 text-white" style="width:600px;" onclick="add()">Add New Task</button> 
+   <button class="col-6 btn3 text-white" style="width:600px;" onclick="complete()"> Complete Task</button> 
+    <button class="col-6 btn4 text-white" style="width:600px;" onclick="deleted()">Delete Task</button> 
+     <button class="col-6 btn5 text-white  align-self-start " style="width:600px;" onclick="statistics()"> Task Statistices</button> 
+    </div>
+  
+ 
+  </div>
+</div>
+
+
+<div class="container  bg-white rounded-3 position-relative mt-5">
+  <div class="card-header text-center fs-3 text pt-4"> Recipe Management</div>
+  <hr>
+  <div class="card-body">
+    <div class="row d-flex justify-content-xxl-between  d-flex justify-content-md-around m-3 ">
+         <button class="col-6 btn1 text-white" style="width:600px;" onclick="VIEW()">View All Recipes</button> 
+  <button class="col-6 btn6 text-white" style="width:600px;" onclick="ADD()">Add New Recipes</button> 
+   <button class="col-6 btn2 text-white" style="width:600px;" onclick="search()"> Search Recipes</button> 
+    <button class="col-6 btn3 text-white" style="width:600px;" onclick="randam()">Random Recipes</button> 
+  
+    </div>
+  
+ 
+  </div>
+</div>
+    </main>
+    <footer></footer>
+    
+     <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.7/dist/js/bootstrap.bundle.min.js" integrity="sha384-ndDqU0Gzau9qJ1lfW4pNLlhNTkCfHzAVBReH9diLvGRem5+R9g2FzA8ZGN954O5Q" crossorigin="anonymous"></script>
+ 
+</body>
+</html>
